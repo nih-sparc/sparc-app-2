@@ -172,7 +172,7 @@ mapTypes.forEach((map) => {
             })
           }
           // Switch to the different flatmap
-          cy.get('.el-select.select-box.el-tooltip__trigger.el-tooltip__trigger > .el-select__wrapper').click({ force: true }).then(() => {
+          cy.get('.el-select.select-box > .el-select__wrapper').click({ force: true }).then(() => {
             cy.get('.el-select-dropdown__item:visible').should(($dropdown) => {
               expect($dropdown, 'Dropdown should have multiple items').to.have.length(6)
             })
