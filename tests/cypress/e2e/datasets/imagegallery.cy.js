@@ -98,7 +98,10 @@ datasetIds.forEach((datasetId) => {
                         cy.get('.pane-1 > .content-container > .toolbar > .toolbar-flex-container > .toolbar-left > .el-select > .el-select__wrapper > .el-select__selection > .el-select__placeholder > span').should(($title) => {
                           expect($title, 'Map Viewer should display scaffold').to.contain('Scaffold')
                         })
-                        cy.waitForScaffoldLoading()
+                        // Dataset scaffolds can be large (dataset 76 is ~85MB), and going back
+                        // while files are still downloading leaves the detail page unable to load
+                        cy.waitForScaffoldLoading(180000)
+                        cy.waitForMapTreeControlLoading(180000)
                         cy.checkScaffoldContextCard()
                       }
                       if (item === 'Flatmap') {

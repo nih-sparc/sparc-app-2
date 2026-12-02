@@ -87,15 +87,17 @@ Cypress.Commands.add('waitForFlatmapLoading', () => {
   cy.wait(5000)
 })
 
-Cypress.Commands.add('waitForScaffoldLoading', () => {
-  cy.get('.scaffold-container > .el-loading-mask', { timeout: 60000 }).should(($loadingMask) => {
+// Note: this mask clears once the first scaffold file is in. Follow with
+// waitForMapTreeControlLoading to wait for the whole scaffold to finish loading.
+Cypress.Commands.add('waitForScaffoldLoading', (timeout = 60000) => {
+  cy.get('.scaffold-container > .el-loading-mask', { timeout }).should(($loadingMask) => {
     expect($loadingMask, 'Scaffold loading mask should not exist').to.not.exist
   })
   cy.wait(5000)
 })
 
-Cypress.Commands.add('waitForMapTreeControlLoading', () => {
-  cy.get('.el-tree > .el-loading-mask', { timeout: 60000 }).should(($loadingMask) => {
+Cypress.Commands.add('waitForMapTreeControlLoading', (timeout = 60000) => {
+  cy.get('.el-tree > .el-loading-mask', { timeout }).should(($loadingMask) => {
     expect($loadingMask, 'Map tree control loading mask should not exist').to.not.exist
   })
   cy.wait(5000)
@@ -231,7 +233,8 @@ Cypress.Commands.add('checkFilterInitialised', () => {
  */
 Cypress.Commands.add('clickOnDetailTab', (tabName) => {
   let tabExist = false
-  cy.get('#datasetDetailsTabsContainer > .style1').then(($tabs) => {
+  // Tabs are client-only, so they only exist once the page has hydrated
+  cy.get('#datasetDetailsTabsContainer > .style1', { timeout: 60000 }).then(($tabs) => {
     if ($tabs.text().includes(tabName)) {
       tabExist = true
       cy.wrap($tabs).contains(tabName).click()
@@ -250,7 +253,8 @@ Cypress.Commands.add('backToDetailPage', (datasetId) => {
   const maxRetry = 3
   let retry = 0
   const backToDetailPage = () => {
-    cy.url().then((url) => {
+    // cy.url() asks the browser for the URL; a page busy loading a large scaffold can take a while to answer
+    cy.url({ timeout: 60000 }).then((url) => {
       if (detailPath.test(url)) {
         return
       }
@@ -263,7 +267,7 @@ Cypress.Commands.add('backToDetailPage', (datasetId) => {
         // Give up on history navigation, visit directly and fail loudly if still not there
         cy.visit(`/datasets/${datasetId}?type=dataset`)
         cy.waitForPageLoading()
-        cy.url().should('match', detailPath)
+        cy.url({ timeout: 60000 }).should('match', detailPath)
       }
     })
   }
