@@ -12,11 +12,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/flatmapvuer@npm:1.21.0":
-  version: 1.21.0
-  resolution: "@abi-software/flatmapvuer@npm:1.21.0"
+"@abi-software/flatmapvuer@npm:1.22.0":
+  version: 1.22.0
+  resolution: "@abi-software/flatmapvuer@npm:1.22.0"
   dependencies:
-    "@abi-software/map-utilities": "npm:1.14.0"
+    "@abi-software/map-utilities": "npm:^1.15.0"
     "@abi-software/sparc-annotation": "npm:0.3.2"
     "@abi-software/svg-sprite": "npm:1.4.0"
     "@element-plus/icons-vue": "npm:^2.3.2"
@@ -41,7 +41,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/902e3f75f53d850918d7b9c16da278e1b6ff99fe9d6706eda08ad87690979d4df6b8f4f1b9508663c62fb639221b6a22942ca2ad0f8605659920b6674b255c37
+  checksum: 10c0/94c7c48ef3a67c95d9cd8e9b45aefbc39573805615f33060e526b6c69c71eab48842e3636a998ef4405698e9de933945fbea34d7002cd252f27b668082849993
   languageName: node
   linkType: hard
 
@@ -107,9 +107,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/map-utilities@npm:1.14.0":
-  version: 1.14.0
-  resolution: "@abi-software/map-utilities@npm:1.14.0"
+"@abi-software/map-utilities@npm:1.15.0":
+  version: 1.15.0
+  resolution: "@abi-software/map-utilities@npm:1.15.0"
   dependencies:
     "@abi-software/svg-sprite": "npm:1.4.0"
     "@element-plus/icons-vue": "npm:^2.3.2"
@@ -134,7 +134,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/0c36f25115238e29a99c48c1786b84fdf4c735bf51598dfc63ff8b57833b1c594b3a1e82ef2adf75cb8872ed730eebe064a8ed12247e58697a6c77a7eb997d5a
+  checksum: 10c0/9012c65117715552f4464b8f6624242052192e720b2f97ed00b82ef75f96f6018861dcd9b0b7ea2c207a2398d86524c9a30cf8ded365be0ffaa0a76ae743929d
   languageName: node
   linkType: hard
 
