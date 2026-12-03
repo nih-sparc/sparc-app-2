@@ -12,11 +12,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/flatmapvuer@npm:1.21.0":
-  version: 1.21.0
-  resolution: "@abi-software/flatmapvuer@npm:1.21.0"
+"@abi-software/flatmapvuer@npm:1.22.0":
+  version: 1.22.0
+  resolution: "@abi-software/flatmapvuer@npm:1.22.0"
   dependencies:
-    "@abi-software/map-utilities": "npm:1.14.0"
+    "@abi-software/map-utilities": "npm:^1.15.0"
     "@abi-software/sparc-annotation": "npm:0.3.2"
     "@abi-software/svg-sprite": "npm:1.4.0"
     "@element-plus/icons-vue": "npm:^2.3.2"
@@ -41,7 +41,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/902e3f75f53d850918d7b9c16da278e1b6ff99fe9d6706eda08ad87690979d4df6b8f4f1b9508663c62fb639221b6a22942ca2ad0f8605659920b6674b255c37
+  checksum: 10c0/94c7c48ef3a67c95d9cd8e9b45aefbc39573805615f33060e526b6c69c71eab48842e3636a998ef4405698e9de933945fbea34d7002cd252f27b668082849993
   languageName: node
   linkType: hard
 
@@ -72,12 +72,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/map-side-bar@npm:2.20.0":
-  version: 2.20.0
-  resolution: "@abi-software/map-side-bar@npm:2.20.0"
+"@abi-software/map-side-bar@npm:2.21.0":
+  version: 2.21.0
+  resolution: "@abi-software/map-side-bar@npm:2.21.0"
   dependencies:
     "@abi-software/gallery": "npm:1.7.0"
-    "@abi-software/map-utilities": "npm:1.13.0"
+    "@abi-software/map-utilities": "npm:^1.15.0"
     "@abi-software/svg-sprite": "npm:1.4.0"
     "@element-plus/icons-vue": "npm:^2.3.2"
     "@esbuild/darwin-arm64": "npm:0.28.2"
@@ -103,13 +103,13 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/f15a86639b404e4959fb2bb448306d6f96eaa025fc8960d992c3f04c73eeeb3d66fa7158256542f8c915d0705d2fcd917ead429c2c5cf6fff8088cff501ef2d7
+  checksum: 10c0/8916326d50b2d66ef5ce3b87c4d24110f5ac2ca1385a9090cffb148d80af79b9cf6a4832d5c3bccc5a187ff3fad733209c567cb1db5db07be4ed396bba16ce5f
   languageName: node
   linkType: hard
 
-"@abi-software/map-utilities@npm:1.14.0":
-  version: 1.14.0
-  resolution: "@abi-software/map-utilities@npm:1.14.0"
+"@abi-software/map-utilities@npm:1.15.0":
+  version: 1.15.0
+  resolution: "@abi-software/map-utilities@npm:1.15.0"
   dependencies:
     "@abi-software/svg-sprite": "npm:1.4.0"
     "@element-plus/icons-vue": "npm:^2.3.2"
@@ -134,19 +134,19 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/0c36f25115238e29a99c48c1786b84fdf4c735bf51598dfc63ff8b57833b1c594b3a1e82ef2adf75cb8872ed730eebe064a8ed12247e58697a6c77a7eb997d5a
+  checksum: 10c0/9012c65117715552f4464b8f6624242052192e720b2f97ed00b82ef75f96f6018861dcd9b0b7ea2c207a2398d86524c9a30cf8ded365be0ffaa0a76ae743929d
   languageName: node
   linkType: hard
 
-"@abi-software/mapintegratedvuer@npm:1.24.1":
-  version: 1.24.1
-  resolution: "@abi-software/mapintegratedvuer@npm:1.24.1"
+"@abi-software/mapintegratedvuer@npm:1.25.0":
+  version: 1.25.0
+  resolution: "@abi-software/mapintegratedvuer@npm:1.25.0"
   dependencies:
-    "@abi-software/flatmapvuer": "npm:1.21.0"
-    "@abi-software/map-side-bar": "npm:2.20.0"
-    "@abi-software/map-utilities": "npm:1.14.0"
-    "@abi-software/plotvuer": "npm:1.3.0"
-    "@abi-software/scaffoldvuer": "npm:2.1.0"
+    "@abi-software/flatmapvuer": "npm:1.22.0"
+    "@abi-software/map-side-bar": "npm:2.21.0"
+    "@abi-software/map-utilities": "npm:1.15.0"
+    "@abi-software/plotvuer": "npm:1.4.0"
+    "@abi-software/scaffoldvuer": "npm:2.2.0"
     "@abi-software/simulationvuer": "npm:4.4.0"
     "@abi-software/sparc-annotation": "npm:0.3.2"
     "@abi-software/svg-sprite": "npm:1.4.0"
@@ -176,7 +176,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/3d0e393951d10ffdbef7082aeac8a86177b4f80a3031b9b05e29745f3ced04086450dda32189010252e5c5300d93d4bb471f0f7d6eb23ccb0234cf5cb3d8a1c8
+  checksum: 10c0/c695cb70597739aaaea95e48661ade8a45d7a5b85eab834d28f986e434f5f703c13e9a3e00be8541d6e1273e8880c69b4b6d873ef06c9333a55256e3050f34c8
   languageName: node
   linkType: hard
 
@@ -233,11 +233,45 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/scaffoldvuer@npm:2.1.0":
-  version: 2.1.0
-  resolution: "@abi-software/scaffoldvuer@npm:2.1.0"
+"@abi-software/plotvuer@npm:1.4.0":
+  version: 1.4.0
+  resolution: "@abi-software/plotvuer@npm:1.4.0"
   dependencies:
-    "@abi-software/map-utilities": "npm:^1.13.0"
+    "@abi-software/map-utilities": "npm:^1.15.0"
+    "@abi-software/svg-sprite": "npm:1.4.0"
+    "@esbuild/darwin-arm64": "npm:0.28.2"
+    "@esbuild/linux-x64": "npm:0.28.2"
+    "@rollup/rollup-darwin-arm64": "npm:4.63.0"
+    "@rollup/rollup-linux-x64-gnu": "npm:4.63.0"
+    "@rollup/rollup-win32-x64-msvc": "npm:4.63.0"
+    css-element-queries: "npm:^1.2.3"
+    element-plus: "npm:^2.14.5"
+    papaparse: "npm:^5.7.0"
+    plotly.js: "npm:2.35.3"
+    vue: "npm:^3.5.41"
+    vue-draggable-resizable: "npm:^2.3.0"
+    vue-router: "npm:^5.2.0"
+    vue3-draggable-resizable: "npm:^1.6.5"
+  dependenciesMeta:
+    "@esbuild/darwin-arm64":
+      optional: true
+    "@esbuild/linux-x64":
+      optional: true
+    "@rollup/rollup-darwin-arm64":
+      optional: true
+    "@rollup/rollup-linux-x64-gnu":
+      optional: true
+    "@rollup/rollup-win32-x64-msvc":
+      optional: true
+  checksum: 10c0/ad2c6a09e520c53a1ad172a4d45a97e7d76c51d434472d7b8f701d68cd4759676ddc42e106fd230aacee18ed681d463f667ce8a655cc7c083c12652c12a587cb
+  languageName: node
+  linkType: hard
+
+"@abi-software/scaffoldvuer@npm:2.2.0":
+  version: 2.2.0
+  resolution: "@abi-software/scaffoldvuer@npm:2.2.0"
+  dependencies:
+    "@abi-software/map-utilities": "npm:^1.15.0"
     "@abi-software/sparc-annotation": "npm:^0.3.2"
     "@abi-software/svg-sprite": "npm:1.4.0"
     "@element-plus/icons-vue": "npm:^2.3.2"
@@ -253,7 +287,7 @@ __metadata:
     simple-dropzone: "npm:^0.8.3"
     vue: "npm:^3.5.41"
     vue-router: "npm:^5.2.0"
-    zincjs: "npm:^3.0.2"
+    zincjs: "npm:^3.0.3"
   dependenciesMeta:
     "@esbuild/darwin-arm64":
       optional: true
@@ -265,7 +299,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/e266be2d5c28e1ede6e60151b4d76a578f9a5e0fffd84949135e92b4e211311fbffc5bb52b33150888fab3203633e5d60a05647a4afaf8f4eed8b702e1a509d8
+  checksum: 10c0/52ab9b07ac7532a42ab6ab683534271f6023a645201a2e0d641b1a2737dc25dfa3ab08223e8332199fa8bba26060d5777b9404c450766bc318e10d808d694a89
   languageName: node
   linkType: hard
 
@@ -15469,7 +15503,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "nuxt-app@workspace:."
   dependencies:
-    "@abi-software/mapintegratedvuer": "npm:1.24.1"
+    "@abi-software/mapintegratedvuer": "npm:1.25.0"
     "@abi-software/plotcomponents": "npm:^0.2.4"
     "@abi-software/plotdatahelpers": "npm:^0.1.3"
     "@abi-software/simulationvuer": "npm:4.4.0"
@@ -21378,16 +21412,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zincjs@npm:^3.0.2":
-  version: 3.0.2
-  resolution: "zincjs@npm:3.0.2"
+"zincjs@npm:^3.0.3":
+  version: 3.0.3
+  resolution: "zincjs@npm:3.0.3"
   dependencies:
     css-element-queries: "npm:^1.2.2"
     lodash: "npm:^4.17.19"
     nifti-reader-js: "npm:0.8.0"
     three: "npm:^0.185.1"
     three-spritetext: "npm:1.10.0"
-  checksum: 10c0/c151dadd47927e89049a84975c2f2c7181721b939794bc6c41941e410e218a696cfa4c4b7e0deddc2d4f38af9da4c4a255e7c86b9ac9a251d0178006cc64bec3
+  checksum: 10c0/e1440da00067e67361d42e96a55643812186fbe5b7a918feef0bb1f90fc7d60a300271def412e10a3ab3e43cd540df12fe50e67977ff6247fd9205feab191065
   languageName: node
   linkType: hard
 
