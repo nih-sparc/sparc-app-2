@@ -15546,7 +15546,7 @@ __metadata:
     nuxt-simple-robots: "npm:^4.0.1"
     nuxt-svgo: "npm:^5.3.0"
     patch-package: "npm:^8.0.1"
-    pennsieve-dashboard: "npm:1.4.1"
+    pennsieve-dashboard: "npm:1.5.0"
     plotly.js: "npm:2.35.3"
     plyr: "npm:^3.8.4"
     postinstall-postinstall: "npm:^2.1.0"
@@ -16363,9 +16363,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pennsieve-dashboard@npm:1.4.1":
-  version: 1.4.1
-  resolution: "pennsieve-dashboard@npm:1.4.1"
+"pennsieve-dashboard@npm:1.5.0":
+  version: 1.5.0
+  resolution: "pennsieve-dashboard@npm:1.5.0"
   dependencies:
     "@element-plus/icons-vue": "npm:^2.3.2"
     dompurify: "npm:^3.2.6"
@@ -16375,7 +16375,7 @@ __metadata:
     element-plus: ^2.11.0
     pinia: ^2.0.0 || ^3.0.0
     vue: ^3.4.0
-  checksum: 10c0/d010e96278240271ac8acb944e5963f7c50edaec31191c63290dc25281887ac3ddf5df209cf8bebb42b1e4f47ddc4cf7e16aea789af1e0d42735142fc7c2c6d9
+  checksum: 10c0/8a83e6e9c47125d66d9fd4a38f560f2f19e02b9b1047b05181bc735576e4edd92dfa394c69dc810945a7ec1a6b2e1070fc3e5e5fe9163be7919c68fedd272af7
   languageName: node
   linkType: hard
 
