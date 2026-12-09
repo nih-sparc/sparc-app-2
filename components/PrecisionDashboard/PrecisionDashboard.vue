@@ -8,6 +8,7 @@
       <MultiDashboard
         v-if="s3Url"
         class="dashboard-app"
+        :style="dataset.theme"
         :dashboardOptions="dashboardOptions"
         :default="dashboardOptions[0]"
       ></MultiDashboard>
