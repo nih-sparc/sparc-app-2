@@ -1,8 +1,17 @@
 <template>
   <el-table :data="tableData" :show-header="false" empty-text="No Results">
-    <el-table-column prop="banner" label="Image" width="160">
+    <el-table-column prop="banner" label="Image" :width="galleryView ? 304 : 160">
       <template v-slot="scope">
         <div v-if="scope.row.pennsieve">
+          <dataset-gallery-carousel
+            :enabled="galleryView"
+            :dataset-id="scope.row.object_id"
+            :link="{
+              name: 'datasets-datasetId',
+              params: { datasetId: scope.row.object_id },
+              query: { type: getSearchResultsType(scope.row.item), datasetDetailsTab: 'images' }
+            }"
+          >
           <nuxt-link
             :to="{
               name: 'datasets-datasetId',
@@ -24,6 +33,7 @@
               Embargoed
             </sparc-pill>
           </nuxt-link>
+          </dataset-gallery-carousel>
         </div>
       </template>
     </el-table-column>
@@ -71,6 +81,7 @@
 
 <script>
 import SparcPill from '@/components/SparcPill/SparcPill.vue'
+import DatasetGalleryCarousel from '@/components/DatasetGalleryCarousel/DatasetGalleryCarousel.vue'
 import FormatDate from '@/mixins/format-date'
 import StorageMetrics from '@/mixins/bf-storage-metrics'
 import _ from 'lodash'
@@ -79,7 +90,7 @@ import { HIGHLIGHT_HTML_TAG } from '@/utils/utils'
 export default {
   name: 'DatasetSearchResults',
 
-  components: { SparcPill },
+  components: { SparcPill, DatasetGalleryCarousel },
 
   mixins: [FormatDate, StorageMetrics],
 
@@ -87,6 +98,11 @@ export default {
     tableData: {
       type: Array,
       default: () => []
+    },
+    // Show each dataset's images as a carousel instead of its banner.
+    galleryView: {
+      type: Boolean,
+      default: false
     },
   },
 

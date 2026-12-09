@@ -61,6 +61,8 @@
                   </client-only>
                 </p>
                 <span v-if="searchData.items.length" class="label1">
+                  <el-switch v-if="searchType.type !== 'collection'" class="mr-16" :model-value="isGalleryView"
+                    active-text="Gallery View" @change="setGalleryView" />
                   Sort
                   <sort-menu :options="algoliaSortOptions" :selected-option="selectedAlgoliaSortOption"
                     @update-selected-option="onAlgoliaSortOptionChange" />
@@ -72,7 +74,7 @@
                   error, please try again later.
                 </p>
                 <collections-search-results v-if="searchType.type == 'collection'" :tableData="tableData" />
-                <dataset-search-results v-else :tableData="tableData" />
+                <dataset-search-results v-else :tableData="tableData" :galleryView="isGalleryView" />
                 <div v-if="searchHasAltResults && searchType.type != 'collection'" class="mt-24">
                   <template v-if="searchData.total === 0">
                     No results were found for <strong>{{ searchType.label }}</strong>.
@@ -291,6 +293,10 @@ export default {
   },
 
   computed: {
+    // Gallery View: dataset results show their images instead of their banner.
+    isGalleryView() {
+      return this.$route.query.view === 'gallery'
+    },
     showDeviceType() {
       return this.$config.public.SHOW_DEVICE_TYPE == 'true'
     },
@@ -586,6 +592,11 @@ export default {
         ? (this.titleColumnWidth = 150)
         : (this.titleColumnWidth = 300)
       this.windowWidth = width
+    },
+
+    setGalleryView(on) {
+      const { view, ...query } = this.$route.query
+      this.$router.replace({ query: on ? { ...query, view: 'gallery' } : query })
     },
 
     searchColSpan(viewport) {

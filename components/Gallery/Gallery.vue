@@ -18,7 +18,7 @@
               <component v-else-if="galleryItemType === 'datasets'" :is="galleryItemComponent" :width="cardWidth"
                 :key="item.intId" :item="item" />
               <component v-else-if="galleryItemType === 'fileViewer'" :is="galleryItemComponent" :data="item"
-                :width="cardWidth" show-card-details @card-clicked="cardClicked" />
+                :width="cardWidth" :show-card-details="showCardDetails" @card-clicked="cardClicked" />
               <component v-else-if="galleryItemType === 'inProgressDatasets'" :is="galleryItemComponent" :width="cardWidth"
                 :key="item" :item="item" />
               <component v-else-if="galleryItemType === 'relatedDatasets'" :is="galleryItemComponent" :width="cardWidth"
@@ -87,6 +87,11 @@ export default {
       default: 'fileViewer'
     },
     showMetricsCardSubData: {
+      type: Boolean,
+      default: true
+    },
+    // fileViewer cards: show the type, title and button under the image.
+    showCardDetails: {
       type: Boolean,
       default: true
     }
