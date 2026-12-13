@@ -138,16 +138,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/mapintegratedvuer@npm:1.25.0":
-  version: 1.25.0
-  resolution: "@abi-software/mapintegratedvuer@npm:1.25.0"
+"@abi-software/mapintegratedvuer@npm:1.26.0-beta.0":
+  version: 1.26.0-beta.0
+  resolution: "@abi-software/mapintegratedvuer@npm:1.26.0-beta.0"
   dependencies:
     "@abi-software/flatmapvuer": "npm:1.22.0"
     "@abi-software/map-side-bar": "npm:2.21.0"
     "@abi-software/map-utilities": "npm:1.15.0"
-    "@abi-software/plotvuer": "npm:1.4.0"
+    "@abi-software/plotvuer": "npm:^2.0.0-beta.2"
     "@abi-software/scaffoldvuer": "npm:2.2.0"
-    "@abi-software/simulationvuer": "npm:4.4.0"
+    "@abi-software/simulationvuer": "npm:4.8.0"
     "@abi-software/sparc-annotation": "npm:0.3.2"
     "@abi-software/svg-sprite": "npm:1.4.0"
     "@element-plus/icons-vue": "npm:^2.3.2"
@@ -176,27 +176,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/c695cb70597739aaaea95e48661ade8a45d7a5b85eab834d28f986e434f5f703c13e9a3e00be8541d6e1273e8880c69b4b6d873ef06c9333a55256e3050f34c8
-  languageName: node
-  linkType: hard
-
-"@abi-software/plotcomponents@npm:^0.2.4":
-  version: 0.2.4
-  resolution: "@abi-software/plotcomponents@npm:0.2.4"
-  dependencies:
-    "@abi-software/svg-sprite": "npm:^1.0.1"
-    element-plus: "npm:^2.9.3"
-    vue: "npm:3.4.21"
-  checksum: 10c0/e4a0d3e51e7b03fd8e68fb3f9619a5830721f8c8a0b49f9fe40fe9407bcece559c467eb1a7ddd638509249baafbc2816c6e23551a767c1fe6d722ddd53e33bc3
-  languageName: node
-  linkType: hard
-
-"@abi-software/plotdatahelpers@npm:^0.1.3":
-  version: 0.1.3
-  resolution: "@abi-software/plotdatahelpers@npm:0.1.3"
-  dependencies:
-    papaparse: "npm:^5.5.1"
-  checksum: 10c0/ee5a37e799ac5e0325fa4ae70ad24cd63c6464473c822bd9b6fbf297d0c903f630ab1503ad1b92459bc355fbd042e762742f2e510cc6b91a55323e559ad2a799
+  checksum: 10c0/5d287f8905116e575ed4a9d3886aee1c98383be7f81fa05ffafc0177bd94188b08ea7de26faa7064b2240cd2d43a2a62b1b09e249ceb11ce7110cade71811378
   languageName: node
   linkType: hard
 
@@ -233,25 +213,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/plotvuer@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@abi-software/plotvuer@npm:1.4.0"
+"@abi-software/plotvuer@npm:^2.0.0-beta.2":
+  version: 2.0.0-beta.2
+  resolution: "@abi-software/plotvuer@npm:2.0.0-beta.2"
   dependencies:
     "@abi-software/map-utilities": "npm:^1.15.0"
     "@abi-software/svg-sprite": "npm:1.4.0"
     "@esbuild/darwin-arm64": "npm:0.28.2"
     "@esbuild/linux-x64": "npm:0.28.2"
+    "@opencor/plot": "npm:0.20261209.1"
     "@rollup/rollup-darwin-arm64": "npm:4.63.0"
     "@rollup/rollup-linux-x64-gnu": "npm:4.63.0"
     "@rollup/rollup-win32-x64-msvc": "npm:4.63.0"
     css-element-queries: "npm:^1.2.3"
-    element-plus: "npm:^2.14.5"
     papaparse: "npm:^5.7.0"
-    plotly.js: "npm:2.35.3"
-    vue: "npm:^3.5.41"
+    uplot: "npm:^1.6.32"
     vue-draggable-resizable: "npm:^2.3.0"
     vue-router: "npm:^5.2.0"
     vue3-draggable-resizable: "npm:^1.6.5"
+  peerDependencies:
+    element-plus: ^2.14.5
+    vue: ^3.5.41
   dependenciesMeta:
     "@esbuild/darwin-arm64":
       optional: true
@@ -263,7 +245,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/ad2c6a09e520c53a1ad172a4d45a97e7d76c51d434472d7b8f701d68cd4759676ddc42e106fd230aacee18ed681d463f667ce8a655cc7c083c12652c12a587cb
+  checksum: 10c0/966b3fefae540be1cfe583dae9a0695811187773f763ebc67eb7fd93d751c8eec183a6cd73c995dd8784c7389a0db7acedda4a79a9fe60ca33ab3ed56121dc7b
   languageName: node
   linkType: hard
 
@@ -303,14 +285,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/simulationvuer@npm:4.4.0":
-  version: 4.4.0
-  resolution: "@abi-software/simulationvuer@npm:4.4.0"
+"@abi-software/simulationvuer@npm:4.8.0":
+  version: 4.8.0
+  resolution: "@abi-software/simulationvuer@npm:4.8.0"
   dependencies:
     "@abi-software/plotvuer": "npm:1.3.0"
     "@esbuild/darwin-arm64": "npm:0.28.2"
     "@esbuild/linux-x64": "npm:0.28.2"
-    "@opencor/opencor": "npm:^1.20261016.3"
+    "@opencor/opencor": "npm:^1.20261210.0"
     "@rollup/rollup-darwin-arm64": "npm:4.63.0"
     "@rollup/rollup-linux-x64-gnu": "npm:4.63.0"
     "@rollup/rollup-win32-x64-msvc": "npm:4.63.0"
@@ -330,7 +312,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/c2c0729570f90490a96d1ecb339fa95bfce04c9cbc71d0559a35bb3ad192430fe45456c1f985b03906784cf8aa9a9ad12b4b3bfc9ec267e3ebd142aa908b21eb
+  checksum: 10c0/bc78b22feef20dd52f7f11a1f578c8f581fecbe7e1bbb2d04735c5b0ce08d91c91be98f05ce5747d2218fe6a7dfd98130aa6371ed9d6bdb249388823ab4c8332
   languageName: node
   linkType: hard
 
@@ -367,15 +349,6 @@ __metadata:
     "@rollup/rollup-win32-x64-msvc":
       optional: true
   checksum: 10c0/9f0f6b265c61f23be83d26427647349c536a6f93f455cfd5e1f27f5236fd4e79f707d443695a99d3e90d113b15379e94438c2b721ff160b9cbc4c65e7e1793c9
-  languageName: node
-  linkType: hard
-
-"@abi-software/svg-sprite@npm:^1.0.1":
-  version: 1.0.1
-  resolution: "@abi-software/svg-sprite@npm:1.0.1"
-  dependencies:
-    vue: "npm:^3.3.13"
-  checksum: 10c0/ff72405bfd30ab805d3136b99a9735ce5ab6847148bdc27c27a02d9c6dc644568ae9e8b8bda90178d738acb1e38bf64e7a475ccc672391b80bbe1f7711672f1f
   languageName: node
   linkType: hard
 
@@ -3872,135 +3845,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@napi-rs/keyring-darwin-arm64@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-darwin-arm64@npm:2.1.1"
-  conditions: os=darwin & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-darwin-x64@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-darwin-x64@npm:2.1.1"
-  conditions: os=darwin & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-freebsd-x64@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-freebsd-x64@npm:2.1.1"
-  conditions: os=freebsd & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-linux-arm-gnueabihf@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-linux-arm-gnueabihf@npm:2.1.1"
-  conditions: os=linux & cpu=arm
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-linux-arm64-gnu@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-linux-arm64-gnu@npm:2.1.1"
-  conditions: os=linux & cpu=arm64 & libc=glibc
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-linux-arm64-musl@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-linux-arm64-musl@npm:2.1.1"
-  conditions: os=linux & cpu=arm64 & libc=musl
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-linux-riscv64-gnu@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-linux-riscv64-gnu@npm:2.1.1"
-  conditions: os=linux & cpu=riscv64 & libc=glibc
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-linux-x64-gnu@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-linux-x64-gnu@npm:2.1.1"
-  conditions: os=linux & cpu=x64 & libc=glibc
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-linux-x64-musl@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-linux-x64-musl@npm:2.1.1"
-  conditions: os=linux & cpu=x64 & libc=musl
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-win32-arm64-msvc@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-win32-arm64-msvc@npm:2.1.1"
-  conditions: os=win32 & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-win32-ia32-msvc@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-win32-ia32-msvc@npm:2.1.1"
-  conditions: os=win32 & cpu=ia32
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring-win32-x64-msvc@npm:2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring-win32-x64-msvc@npm:2.1.1"
-  conditions: os=win32 & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@napi-rs/keyring@npm:^2.1.1":
-  version: 2.1.1
-  resolution: "@napi-rs/keyring@npm:2.1.1"
-  dependencies:
-    "@napi-rs/keyring-darwin-arm64": "npm:2.1.1"
-    "@napi-rs/keyring-darwin-x64": "npm:2.1.1"
-    "@napi-rs/keyring-freebsd-x64": "npm:2.1.1"
-    "@napi-rs/keyring-linux-arm-gnueabihf": "npm:2.1.1"
-    "@napi-rs/keyring-linux-arm64-gnu": "npm:2.1.1"
-    "@napi-rs/keyring-linux-arm64-musl": "npm:2.1.1"
-    "@napi-rs/keyring-linux-riscv64-gnu": "npm:2.1.1"
-    "@napi-rs/keyring-linux-x64-gnu": "npm:2.1.1"
-    "@napi-rs/keyring-linux-x64-musl": "npm:2.1.1"
-    "@napi-rs/keyring-win32-arm64-msvc": "npm:2.1.1"
-    "@napi-rs/keyring-win32-ia32-msvc": "npm:2.1.1"
-    "@napi-rs/keyring-win32-x64-msvc": "npm:2.1.1"
-  dependenciesMeta:
-    "@napi-rs/keyring-darwin-arm64":
-      optional: true
-    "@napi-rs/keyring-darwin-x64":
-      optional: true
-    "@napi-rs/keyring-freebsd-x64":
-      optional: true
-    "@napi-rs/keyring-linux-arm-gnueabihf":
-      optional: true
-    "@napi-rs/keyring-linux-arm64-gnu":
-      optional: true
-    "@napi-rs/keyring-linux-arm64-musl":
-      optional: true
-    "@napi-rs/keyring-linux-riscv64-gnu":
-      optional: true
-    "@napi-rs/keyring-linux-x64-gnu":
-      optional: true
-    "@napi-rs/keyring-linux-x64-musl":
-      optional: true
-    "@napi-rs/keyring-win32-arm64-msvc":
-      optional: true
-    "@napi-rs/keyring-win32-ia32-msvc":
-      optional: true
-    "@napi-rs/keyring-win32-x64-msvc":
-      optional: true
-  checksum: 10c0/96160832b9c0ec4586293c2de5c21defd80b03852dfe293cb70b1021b9fac85ab37815614d39ae2a50e4bbf65612410ceadce20e39ea6784f4488fba860be6de
-  languageName: node
-  linkType: hard
-
 "@napi-rs/lzma-linux-x64-gnu@npm:1.5.1":
   version: 1.5.1
   resolution: "@napi-rs/lzma-linux-x64-gnu@npm:1.5.1"
@@ -4591,29 +4435,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opencor/libopencor-types@npm:^1.20261016.1":
-  version: 1.20261019.0
-  resolution: "@opencor/libopencor-types@npm:1.20261019.0"
-  checksum: 10c0/8756d831c5eef7738b9f23ae2eb56a947dd4be8bb2ab0de69804a0ed238610581fe7bda5411885b15c88ef61afc5fd06a2ba4d1d5ebb993c9d0b77852f829d9c
+"@opencor/opencor@npm:^1.20261210.0":
+  version: 1.20261210.0
+  resolution: "@opencor/opencor@npm:1.20261210.0"
+  peerDependencies:
+    vue: ^3.5.2
+  checksum: 10c0/a6736d062ea747d337e4b8a55d8af67e5e0642a5b39294897b1545a563b90a242278ea253d071368680135b3116c4600035f93b99e931ad416472ebc561dd4ce
   languageName: node
   linkType: hard
 
-"@opencor/opencor@npm:^1.20261016.3":
-  version: 1.20261016.3
-  resolution: "@opencor/opencor@npm:1.20261016.3"
+"@opencor/plot@npm:0.20261209.1":
+  version: 0.20261209.1
+  resolution: "@opencor/plot@npm:0.20261209.1"
   dependencies:
-    "@napi-rs/keyring": "npm:^2.1.1"
-    "@opencor/libopencor-types": "npm:^1.20261016.1"
-    "@primeuix/themes": "npm:2.0.3"
-    "@primevue/auto-import-resolver": "npm:4.2.5"
-    "@vueuse/core": "npm:12.8.2"
-    primeicons: "npm:7.0.0"
-    primevue: "npm:4.2.5"
-    vue: "npm:3.4.21"
-    xxhash-wasm: "npm:^1.1.0"
+    uplot: "npm:1.6.32"
   peerDependencies:
-    vue: 3.4.21
-  checksum: 10c0/1b794feeab1a42e14522e59959fddd271a2467317148bd75f09cd08d82aa164c20c8e72f628567ffc4d1bcd0ffff13b19ccb1fec351f97cbbc7039051ed6e89e
+    vue: ^3.5.2
+  checksum: 10c0/77fcc3397c48388c031debd26cbfe2e9ddf481783afa33e02af3227d3232b40a46f2fdd740c446a566a729b3df4fd3624fbccc6800ae79bc7fe11da60e8dfdac
   languageName: node
   linkType: hard
 
@@ -4996,85 +4834,6 @@ __metadata:
   version: 1.2.3
   resolution: "@poppinss/exception@npm:1.2.3"
   checksum: 10c0/44e48400c9f2d33a4904bee99321b89239774bb9210049f1c55864725fd524ff55bc78a5a94a13d5edea93b84e13023c229c88ebba8c2dc717fb4b2205e42ac7
-  languageName: node
-  linkType: hard
-
-"@primeuix/styled@npm:^0.3.2":
-  version: 0.3.2
-  resolution: "@primeuix/styled@npm:0.3.2"
-  dependencies:
-    "@primeuix/utils": "npm:^0.3.2"
-  checksum: 10c0/e97b85095847084844e28fbb252cbfb2090be47fed88e36cd86e886cdf9bd88f1dafa60d407123eaa6503702158347e96c8199e1e38bcbf4f5d65eda5767f261
-  languageName: node
-  linkType: hard
-
-"@primeuix/styled@npm:^0.7.4":
-  version: 0.7.4
-  resolution: "@primeuix/styled@npm:0.7.4"
-  dependencies:
-    "@primeuix/utils": "npm:^0.6.1"
-  checksum: 10c0/e1ed3e6c4a36bd5a6722b8fcd3e79d9fd60a36f174e5d822fd2fa0ecace49508c548228462ff8033961e1aa1bece6ec87c04879097c3691044314629120e968c
-  languageName: node
-  linkType: hard
-
-"@primeuix/themes@npm:2.0.3":
-  version: 2.0.3
-  resolution: "@primeuix/themes@npm:2.0.3"
-  dependencies:
-    "@primeuix/styled": "npm:^0.7.4"
-  checksum: 10c0/4e51aa7ce0a73946b5605c485c281e3e5d82937efa5da1881e31aaae810ccbef34e29b888d24823428ad3303fa2825c99a88dfcb53718e15bfee18b63a12a53d
-  languageName: node
-  linkType: hard
-
-"@primeuix/utils@npm:^0.3.2":
-  version: 0.3.2
-  resolution: "@primeuix/utils@npm:0.3.2"
-  checksum: 10c0/3ada284a982519c4e3cae9ed83e17dbae9d6e505a16b699fa37d69ca14e46350076389f70ef3a5b1a359ba6a0891299a20ec4f9a6ed330ab3bbda7d227e9b84f
-  languageName: node
-  linkType: hard
-
-"@primeuix/utils@npm:^0.6.1":
-  version: 0.6.3
-  resolution: "@primeuix/utils@npm:0.6.3"
-  checksum: 10c0/d08638b0bea6a0124f1461c9eee54e9ad275cde5a061d85861a5b31970bc3714401dccc44abecec74ae37c971a6d795c36c3818637b54c0d7b46acb7b2c46ed9
-  languageName: node
-  linkType: hard
-
-"@primevue/auto-import-resolver@npm:4.2.5":
-  version: 4.2.5
-  resolution: "@primevue/auto-import-resolver@npm:4.2.5"
-  dependencies:
-    "@primevue/metadata": "npm:4.2.5"
-  checksum: 10c0/1ed5836a59888090cb87ccde0b73076ea16f2cefd46bba1dc9e3ff3ca4108f14074b1f26d66f7b647d5ad454c966b4973551507882adc8be1dd694409a182548
-  languageName: node
-  linkType: hard
-
-"@primevue/core@npm:4.2.5":
-  version: 4.2.5
-  resolution: "@primevue/core@npm:4.2.5"
-  dependencies:
-    "@primeuix/styled": "npm:^0.3.2"
-    "@primeuix/utils": "npm:^0.3.2"
-  peerDependencies:
-    vue: ^3.3.0
-  checksum: 10c0/36d73f72c83428b49c4cb49fe9af08230267bdf2d29cfc55f50f24d12873ef69f4f72fe8fc4c3df1544f72a0c313a4b855525960c31c87da0dfb71923ddde102
-  languageName: node
-  linkType: hard
-
-"@primevue/icons@npm:4.2.5":
-  version: 4.2.5
-  resolution: "@primevue/icons@npm:4.2.5"
-  dependencies:
-    "@primeuix/utils": "npm:^0.3.2"
-    "@primevue/core": "npm:4.2.5"
-  checksum: 10c0/1172434df09edbd9f090ab13eb5b4a6dfd7d8f413498a17f603b8e019a99c4ec4427a54620df270233f0648701a2346000102feb9f8c8a7bba83413d595a78d9
-  languageName: node
-  linkType: hard
-
-"@primevue/metadata@npm:4.2.5":
-  version: 4.2.5
-  resolution: "@primevue/metadata@npm:4.2.5"
-  checksum: 10c0/a8977c43955815569214be0f9fd26428c62db2bbc4e73747333f24561369fcf1002969aceb3c0ce5390e5e80e5154f63bb3cef890e5d4c202aa0029575a7fca3
   languageName: node
   linkType: hard
 
@@ -6837,18 +6596,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vueuse/core@npm:12.8.2":
-  version: 12.8.2
-  resolution: "@vueuse/core@npm:12.8.2"
-  dependencies:
-    "@types/web-bluetooth": "npm:^0.0.21"
-    "@vueuse/metadata": "npm:12.8.2"
-    "@vueuse/shared": "npm:12.8.2"
-    vue: "npm:^3.5.13"
-  checksum: 10c0/79c74c7daa471bbf6d51bf83d3750105074d83f6628fcdf41828e9f87977de4a4744968f48ad2d13597e758baf1a0aa5fe4f348dbecf093c9437bd8fd9937b73
-  languageName: node
-  linkType: hard
-
 "@vueuse/core@npm:14.4.0":
   version: 14.4.0
   resolution: "@vueuse/core@npm:14.4.0"
@@ -6874,13 +6621,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vueuse/metadata@npm:12.8.2":
-  version: 12.8.2
-  resolution: "@vueuse/metadata@npm:12.8.2"
-  checksum: 10c0/95d352506608d5f8ae9c99ce494e7e55d864707d903f20401fecf378b08c8ed96631d0b8b38f6cd1d04dda69d9c8d3e4fa37e33caae10692805a9566e316e39c
-  languageName: node
-  linkType: hard
-
 "@vueuse/metadata@npm:14.4.0":
   version: 14.4.0
   resolution: "@vueuse/metadata@npm:14.4.0"
@@ -6892,15 +6632,6 @@ __metadata:
   version: 9.13.0
   resolution: "@vueuse/metadata@npm:9.13.0"
   checksum: 10c0/c2a8a85946f382b9b51b4e96f17f0913091e7c271fbde565b59d3c4fd8f67f2f34778e002d65dd78c420700781e725c05d72cb65acec9c773a423116e8d49cd4
-  languageName: node
-  linkType: hard
-
-"@vueuse/shared@npm:12.8.2":
-  version: 12.8.2
-  resolution: "@vueuse/shared@npm:12.8.2"
-  dependencies:
-    vue: "npm:^3.5.13"
-  checksum: 10c0/43a04cf44e3377ee7666787e597d45ddf83880d3e1835000201b0c471198ce83ad45e4f4a0182d68781c0a23c84a904aab253e4c6279400a235e0246b613bad2
   languageName: node
   linkType: hard
 
@@ -9735,13 +9466,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dayjs@npm:^1.11.13":
-  version: 1.11.13
-  resolution: "dayjs@npm:1.11.13"
-  checksum: 10c0/a3caf6ac8363c7dade9d1ee797848ddcf25c1ace68d9fe8678ecf8ba0675825430de5d793672ec87b24a69bf04a1544b176547b2539982275d5542a7955f35b7
-  languageName: node
-  linkType: hard
-
 "dayjs@npm:^1.11.20":
   version: 1.11.23
   resolution: "dayjs@npm:1.11.23"
@@ -10263,31 +9987,6 @@ __metadata:
   peerDependencies:
     vue: ^3.2.0
   checksum: 10c0/39b82247ecf250eef2da416b2df17966ed8fc702af2b6b21058278bb1bf4376a068e2a93cf821c94b9eb6aba40a9bc1cbd9034831028841e93c21a1b4fa62a08
-  languageName: node
-  linkType: hard
-
-"element-plus@npm:^2.9.3":
-  version: 2.9.6
-  resolution: "element-plus@npm:2.9.6"
-  dependencies:
-    "@ctrl/tinycolor": "npm:^3.4.1"
-    "@element-plus/icons-vue": "npm:^2.3.1"
-    "@floating-ui/dom": "npm:^1.0.1"
-    "@popperjs/core": "npm:@sxzz/popperjs-es@^2.11.7"
-    "@types/lodash": "npm:^4.14.182"
-    "@types/lodash-es": "npm:^4.17.6"
-    "@vueuse/core": "npm:^9.1.0"
-    async-validator: "npm:^4.2.5"
-    dayjs: "npm:^1.11.13"
-    escape-html: "npm:^1.0.3"
-    lodash: "npm:^4.17.21"
-    lodash-es: "npm:^4.17.21"
-    lodash-unified: "npm:^1.0.2"
-    memoize-one: "npm:^6.0.0"
-    normalize-wheel-es: "npm:^1.2.0"
-  peerDependencies:
-    vue: ^3.2.0
-  checksum: 10c0/ce1f7b5534e9a67dac2d1a5134ed42f8960cb73a179009eacef99ce930055a44e7310a73ace97c293387924e69de9eb728e23dc5bfee5797b9ec4a8392fc69c6
   languageName: node
   linkType: hard
 
@@ -15503,10 +15202,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "nuxt-app@workspace:."
   dependencies:
-    "@abi-software/mapintegratedvuer": "npm:1.25.0"
-    "@abi-software/plotcomponents": "npm:^0.2.4"
-    "@abi-software/plotdatahelpers": "npm:^0.1.3"
-    "@abi-software/simulationvuer": "npm:4.4.0"
+    "@abi-software/mapintegratedvuer": "npm:1.26.0-beta.0"
+    "@abi-software/plotvuer": "npm:^2.0.0-beta.2"
+    "@abi-software/simulationvuer": "npm:4.8.0"
     "@algolia/cache-common": "npm:4.27.0"
     "@deck.gl/core": "npm:9.1.15"
     "@deck.gl/extensions": "npm:9.1.15"
@@ -15547,7 +15245,6 @@ __metadata:
     nuxt-svgo: "npm:^5.3.0"
     patch-package: "npm:^8.0.1"
     pennsieve-dashboard: "npm:1.4.1"
-    plotly.js: "npm:2.35.3"
     plyr: "npm:^3.8.4"
     postinstall-postinstall: "npm:^2.1.0"
     postscribe: "npm:^2.0.8"
@@ -16129,13 +15826,6 @@ __metadata:
   version: 2.1.0
   resolution: "pako@npm:2.1.0"
   checksum: 10c0/8e8646581410654b50eb22a5dfd71159cae98145bd5086c9a7a816ec0370b5f72b4648d08674624b3870a521e6a3daffd6c2f7bc00fdefc7063c9d8232ff5116
-  languageName: node
-  linkType: hard
-
-"papaparse@npm:^5.5.1":
-  version: 5.5.2
-  resolution: "papaparse@npm:5.5.2"
-  checksum: 10c0/83b8c0cf570395581a42331cd9231194dbba43bc8c608026739f5180827506575993dc788def039a9666bc103e2a96075de8732ea8a63e507b74c02aa757bcd5
   languageName: node
   linkType: hard
 
@@ -17164,25 +16854,6 @@ __metadata:
   version: 7.1.1
   resolution: "pretty-bytes@npm:7.1.1"
   checksum: 10c0/fde0a5d0027b6ba315978a8190cf4348c8f115f02bb2ca4efc092ad6ddc8238bd8ad5e53ba531fb57de036168787c7ab9bed165841f4634febddb492505e8aaa
-  languageName: node
-  linkType: hard
-
-"primeicons@npm:7.0.0":
-  version: 7.0.0
-  resolution: "primeicons@npm:7.0.0"
-  checksum: 10c0/a7f6344d6db49e785d2040b35f8cae761d15bb8f8ee70ade8981d45438245414e913fe7235921122aade2b0a11a032c98b44dc527be2da11aa791ff145099c06
-  languageName: node
-  linkType: hard
-
-"primevue@npm:4.2.5":
-  version: 4.2.5
-  resolution: "primevue@npm:4.2.5"
-  dependencies:
-    "@primeuix/styled": "npm:^0.3.2"
-    "@primeuix/utils": "npm:^0.3.2"
-    "@primevue/core": "npm:4.2.5"
-    "@primevue/icons": "npm:4.2.5"
-  checksum: 10c0/20de75b6dd4aa73d2fe23bcf52c48760081eafe0fa846fc73bd03235efcd106af816bfa5ba8cec974943070d60f8c38ca212de3433d585b2d565da5efb19d93c
   languageName: node
   linkType: hard
 
@@ -20399,6 +20070,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"uplot@npm:1.6.32, uplot@npm:^1.6.32":
+  version: 1.6.32
+  resolution: "uplot@npm:1.6.32"
+  checksum: 10c0/4d9cdd5f53371656cfc178ea4ae0d8c9bdbe4c98c99df847926d7e5f5a5bcb8043561219da2979fee7616aabe3619d80fee093befdfe39aae65e6621284c39b1
+  languageName: node
+  linkType: hard
+
 "uqr@npm:^0.1.3":
   version: 0.1.3
   resolution: "uqr@npm:0.1.3"
@@ -21252,13 +20930,6 @@ __metadata:
   version: 2.2.0
   resolution: "xtend@npm:2.2.0"
   checksum: 10c0/396c724b8ea54c7346d7ca304116dc9aa0327b4cee4782c0a42707e6022d9a6b1c1d61b056357b1ee24102d6a366a90a313cc38e79bf70452d4d205b64a1575f
-  languageName: node
-  linkType: hard
-
-"xxhash-wasm@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "xxhash-wasm@npm:1.1.0"
-  checksum: 10c0/35aa152fc7d775ae13364fe4fb20ebd89c6ac1f56cdb6060a6d2f1ed68d15180694467e63a4adb3d11936a4798ccd75a540979070e70d9b911e9981bbdd9cea6
   languageName: node
   linkType: hard
 

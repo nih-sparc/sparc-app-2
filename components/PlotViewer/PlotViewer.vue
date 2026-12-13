@@ -2,23 +2,14 @@
   <div class="plot-viewer-page">
     <div class="container p-0">
       <div class="plot-container" v-loading="isLoading">
-        <div id="plotly_graph" ref="plotly_plot_ref" class="vue-plotly" />
         <client-only>
-          <div class="plot-controls">
-            <data-filtering
-              v-model:selection-x="filteredx"
-              v-model:selection-y="filteredy"
-              :titles="titles"
-              @filter-clicked="onFilterClicked"
-            ></data-filtering>
-            <log-switch v-model="scaleState"></log-switch>
-            <zoom-management
-              v-model="plotly_layout"
-              :plotlyPlot="plotly_plot_ref"
-              :plotlyPlotReady="plotly_plot_ready"
-              :dataReset="dataReset"
-            ></zoom-management>
-          </div>
+          <PlotVuer
+            v-if="dataSource && metadata?.attrs"
+            :data-source="dataSource"
+            :metadata="metadata"
+            :supplemental-data="supplementalData"
+            @error="handlePlotDataError"
+          />
         </client-only>
       </div>
       <plot-viewer-metadata
@@ -36,19 +27,16 @@ import { pathOr } from "ramda";
 import PlotViewerMetadata from "@/components/ViewersMetadata/PlotViewerMetadata.vue";
 
 import discover from "@/services/discover";
-import { getPlotlyInstance } from "@/utils/setupPlotly";
-
-import {
-  ZoomManagement,
-  LogSwitch,
-  DataFiltering,
-} from "@abi-software/plotcomponents";
-import {
-  applyFilter,
-  extractTitles,
-  convertToPlotlyData,
-} from "@abi-software/plotdatahelpers";
 import { failMessage } from "@/utils/notification-messages";
+
+// PlotVuer (and the libraries that draw its plots) is only loaded when a plot is shown.
+const PlotVuer = defineAsyncComponent(async () => {
+  const [{ PlotVuer }] = await Promise.all([
+    import("@abi-software/plotvuer"),
+    import("@abi-software/plotvuer/dist/style.css"),
+  ]);
+  return PlotVuer;
+});
 
 const { plotInfo, file, datasetInfo } = defineProps({
   plotInfo: {
@@ -70,39 +58,25 @@ const { plotInfo, file, datasetInfo } = defineProps({
   },
 });
 
-let plotly_data = ref(null);
-let plotly_layout = ref(null);
-let plotly_options = ref(null);
+const metadata = ref(null);
+// The links of the file and of its supplemental file (e.g. its header), which PlotVuer
+// downloads and plots. They are only set once both are known, so that the file is only
+// loaded once.
+const dataSource = ref(null);
+const supplementalData = ref([]);
+const failed = ref(false);
 
-const filteredx = ref([]);
-const filteredy = ref([]);
-const titles = ref({ x: [], y: [] });
-const dataReset = ref(true);
-const plotly_plot_ref = ref(null);
-const plotly_plot_ready = ref(false);
-const source_uri = ref({});
-const supplemental_data = ref([]);
-const metadata = ref({});
-
-let filtered_plotly_data = ref(null);
-
-const isLoading = computed(
-  () => toValue(plotly_plot_ref) === null || toValue(plotly_data) === null
-);
+const isLoading = computed(() => !toValue(dataSource) && !toValue(failed));
 const plotType = computed(() =>
   pathOr("", ["attrs", "style"], toValue(metadata))
 );
 
-const scaleState = computed({
-  get: () => toValue(metadata)?.attrs?.logScale,
-  set: value => (metadata.value.attrs.logScale = value),
-});
-
 function handlePlotDataError(error) {
-  if (error.message === "Not Found") {
+  failed.value = true;
+  if (error?.message === "Not Found") {
     failMessage("Some of the data for the plot is missing or incorrectly referenced, unable to show plot data.");
   } else {
-    failMessage(`An unknown error occured, unable to show plot data: ${error.message}`)
+    failMessage(`An unknown error occured, unable to show plot data: ${error?.message}`)
   }
 }
 
@@ -110,132 +84,60 @@ function isArrayWithEmptyString(arr) {
   return arr instanceof Array && arr.length === 1 && arr[0] === "";
 }
 
+let request = 0;
+
 watch(
   [() => plotInfo, () => datasetInfo],
   () => {
     const { id, version } = toValue(datasetInfo);
+    const currentRequest = ++request;
+    dataSource.value = null;
+    supplementalData.value = [];
+    failed.value = false;
 
     try {
       metadata.value = JSON.parse(
         toValue(plotInfo).datacite.supplemental_json_metadata.description
       );
     } catch {
+      metadata.value = null;
+      failed.value = true;
       failMessage("Metadata for plot is invalid, unable to show plot data.");
+      return;
     }
     let apiCalls = [
       discover.viewLink(id, version, `files/${toValue(plotInfo).dataset.path}`),
     ];
-    if (
-      toValue(plotInfo).datacite.isSupplementedBy.path.length > 0 &&
-      !isArrayWithEmptyString(toValue(plotInfo).datacite.isSupplementedBy.path)
-    ) {
-      apiCalls.push(
-        discover.viewLink(
-          id,
-          version,
-          `files/${toValue(plotInfo).datacite.isSupplementedBy.path[0]}`
-        )
-      );
+    const supplementedBy = toValue(plotInfo).datacite.isSupplementedBy?.path ?? [];
+    if (supplementedBy.length > 0 && !isArrayWithEmptyString(supplementedBy)) {
+      apiCalls.push(discover.viewLink(id, version, `files/${supplementedBy[0]}`));
     }
-    supplemental_data.value = [];
-    Promise.allSettled(apiCalls).then(responses => {
-      if (responses[0].status === "fulfilled") {
-        source_uri.value = responses[0].value;
-        if (responses.length > 1 && responses[1].status === "fulfilled") {
-          supplemental_data.value = [{ uri: responses[1].value }];
-        }
+    Promise.allSettled(apiCalls).then(([fileLink, supplementLink]) => {
+      // Another plot has been asked for in the meantime.
+      if (currentRequest !== request) return;
+      if (fileLink.status !== "fulfilled") {
+        handlePlotDataError(fileLink.reason);
+        return;
       }
+      if (supplementLink?.status === "fulfilled") {
+        supplementalData.value = [{ url: supplementLink.value }];
+      }
+      dataSource.value = { url: fileLink.value };
     });
   },
   { immediate: true, deep: true }
 );
-
-watch([source_uri, scaleState], () => {
-  convertToPlotlyData(
-    toValue(source_uri),
-    toValue(metadata),
-    toValue(supplemental_data),
-    plotly_data,
-    plotly_layout,
-    plotly_options,
-    handlePlotDataError
-  );
-});
-
-function onFilterClicked() {
-  filtered_plotly_data.value = applyFilter(plotly_data, toValue(metadata), {
-    x: toValue(filteredx),
-    y: toValue(filteredy),
-  });
-}
-
-async function updatePlot() {
-  const Plotly = await getPlotlyInstance();
-  Plotly.react(
-    toValue(plotly_plot_ref),
-    filtered_plotly_data.value
-      ? toValue(filtered_plotly_data)
-      : toValue(plotly_data),
-    toValue(plotly_layout),
-    {
-      loading: false,
-      scrollZoom: true,
-      // displayModeBar: false,
-      displaylogo: false,
-      modeBarButtonsToRemove: [
-        "zoom",
-        "pan2d",
-        "zoomIn2d",
-        "zoomOut2d",
-        "autoScale2d",
-        "resetScale2d",
-      ],
-      ...toValue(plotly_options),
-    }
-  ).then(() => {
-    plotly_plot_ready.value = true;
-  });
-}
-
-watch([plotly_layout], () => {
-  if (!toValue(isLoading) && toValue(plotly_layout).xaxis !== undefined) {
-    updatePlot();
-  }
-});
-
-watch(
-  [plotly_data, filtered_plotly_data],
-  () => {
-    if (!toValue(isLoading)) {
-      dataReset.value = false;
-      setTimeout(() => {
-        dataReset.value = true;
-      }, 1);
-
-      // plotly_plot_ready.value = true;
-
-      extractTitles(plotly_data, toValue(metadata), titles);
-      updatePlot();
-    }
-  },
-  { deep: true }
-);
 </script>
 
 <style lang="scss">
-@import "@abi-software/plotcomponents/dist/plotcomponents.css";
 @import "sparc-design-system-components-2/src/assets/_variables.scss";
 
 .plot-container {
   margin-top: 1.5rem;
-  // height: 90vh;
   max-width: calc(100% - 48px);
-}
-
-.plot-controls {
-  display: flex;
-  padding-top: 0.5rem;
-  align-items: center;
+  // PlotVuer fills its container.
+  height: 70vh;
+  min-height: 480px;
 }
 
 .map-icon {
