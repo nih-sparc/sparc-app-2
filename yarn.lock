@@ -138,16 +138,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/mapintegratedvuer@npm:1.26.0-beta.0":
-  version: 1.26.0-beta.0
-  resolution: "@abi-software/mapintegratedvuer@npm:1.26.0-beta.0"
+"@abi-software/mapintegratedvuer@npm:1.26.0-beta.1":
+  version: 1.26.0-beta.1
+  resolution: "@abi-software/mapintegratedvuer@npm:1.26.0-beta.1"
   dependencies:
     "@abi-software/flatmapvuer": "npm:1.22.0"
     "@abi-software/map-side-bar": "npm:2.21.0"
     "@abi-software/map-utilities": "npm:1.15.0"
     "@abi-software/plotvuer": "npm:^2.0.0-beta.2"
     "@abi-software/scaffoldvuer": "npm:2.2.0"
-    "@abi-software/simulationvuer": "npm:4.8.0"
+    "@abi-software/simulationvuer": "npm:4.9.0"
     "@abi-software/sparc-annotation": "npm:0.3.2"
     "@abi-software/svg-sprite": "npm:1.4.0"
     "@element-plus/icons-vue": "npm:^2.3.2"
@@ -176,7 +176,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/5d287f8905116e575ed4a9d3886aee1c98383be7f81fa05ffafc0177bd94188b08ea7de26faa7064b2240cd2d43a2a62b1b09e249ceb11ce7110cade71811378
+  checksum: 10c0/12f4658b0d4410106009d331f9b85980b28ca582ef248f45fe499082524f6ded2ec5d61c7870033b77b3e6da6663b9c5a8720873d62a8e5fd40453f2dfcc84ba
   languageName: node
   linkType: hard
 
@@ -285,14 +285,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/simulationvuer@npm:4.8.0":
-  version: 4.8.0
-  resolution: "@abi-software/simulationvuer@npm:4.8.0"
+"@abi-software/simulationvuer@npm:4.9.0":
+  version: 4.9.0
+  resolution: "@abi-software/simulationvuer@npm:4.9.0"
   dependencies:
     "@abi-software/plotvuer": "npm:1.3.0"
     "@esbuild/darwin-arm64": "npm:0.28.2"
     "@esbuild/linux-x64": "npm:0.28.2"
-    "@opencor/opencor": "npm:^1.20261210.0"
+    "@opencor/opencor": "npm:^1.20261214.3"
     "@rollup/rollup-darwin-arm64": "npm:4.63.0"
     "@rollup/rollup-linux-x64-gnu": "npm:4.63.0"
     "@rollup/rollup-win32-x64-msvc": "npm:4.63.0"
@@ -312,7 +312,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/bc78b22feef20dd52f7f11a1f578c8f581fecbe7e1bbb2d04735c5b0ce08d91c91be98f05ce5747d2218fe6a7dfd98130aa6371ed9d6bdb249388823ab4c8332
+  checksum: 10c0/92c9d6e4683ccd02e8fc605a425196d37811593ff22184ed7fbaab550ad571d045500dba6284a7736fa1061750c0e4d584b15e2689d8fcf7a2b534a11834bba5
   languageName: node
   linkType: hard
 
@@ -4435,12 +4435,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opencor/opencor@npm:^1.20261210.0":
-  version: 1.20261210.0
-  resolution: "@opencor/opencor@npm:1.20261210.0"
+"@opencor/opencor@npm:^1.20261214.3":
+  version: 1.20261214.3
+  resolution: "@opencor/opencor@npm:1.20261214.3"
   peerDependencies:
     vue: ^3.5.2
-  checksum: 10c0/a6736d062ea747d337e4b8a55d8af67e5e0642a5b39294897b1545a563b90a242278ea253d071368680135b3116c4600035f93b99e931ad416472ebc561dd4ce
+  checksum: 10c0/88897828826cb0d4aa7da976c4069ba9ff257d6bde5c4782ddcf128509f2e17a07b5ee6ecbc27f1e46d6372d50798bd14b4279cf42331bc9bafa555a1bdf6897
   languageName: node
   linkType: hard
 
@@ -15202,9 +15202,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "nuxt-app@workspace:."
   dependencies:
-    "@abi-software/mapintegratedvuer": "npm:1.26.0-beta.0"
+    "@abi-software/mapintegratedvuer": "npm:1.26.0-beta.1"
     "@abi-software/plotvuer": "npm:^2.0.0-beta.2"
-    "@abi-software/simulationvuer": "npm:4.8.0"
+    "@abi-software/simulationvuer": "npm:4.9.0"
     "@algolia/cache-common": "npm:4.27.0"
     "@deck.gl/core": "npm:9.1.15"
     "@deck.gl/extensions": "npm:9.1.15"
