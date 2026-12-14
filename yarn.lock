@@ -138,14 +138,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/mapintegratedvuer@npm:1.26.0-beta.1":
-  version: 1.26.0-beta.1
-  resolution: "@abi-software/mapintegratedvuer@npm:1.26.0-beta.1"
+"@abi-software/mapintegratedvuer@npm:1.26.0-beta.2":
+  version: 1.26.0-beta.2
+  resolution: "@abi-software/mapintegratedvuer@npm:1.26.0-beta.2"
   dependencies:
     "@abi-software/flatmapvuer": "npm:1.22.0"
     "@abi-software/map-side-bar": "npm:2.21.0"
     "@abi-software/map-utilities": "npm:1.15.0"
-    "@abi-software/plotvuer": "npm:^2.0.0-beta.2"
+    "@abi-software/plotvuer": "npm:^2.0.0"
     "@abi-software/scaffoldvuer": "npm:2.2.0"
     "@abi-software/simulationvuer": "npm:4.9.0"
     "@abi-software/sparc-annotation": "npm:0.3.2"
@@ -176,7 +176,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/12f4658b0d4410106009d331f9b85980b28ca582ef248f45fe499082524f6ded2ec5d61c7870033b77b3e6da6663b9c5a8720873d62a8e5fd40453f2dfcc84ba
+  checksum: 10c0/905adf476e671cf184cb3526cf8ade248f4a09ebc2ed619d934b240d3fa59b0fb794daa242879c755fb133ef6a0cce812aec78ded76962a8d06e89be1c7b5416
   languageName: node
   linkType: hard
 
@@ -213,9 +213,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@abi-software/plotvuer@npm:^2.0.0-beta.2":
-  version: 2.0.0-beta.2
-  resolution: "@abi-software/plotvuer@npm:2.0.0-beta.2"
+"@abi-software/plotvuer@npm:2.0.0, @abi-software/plotvuer@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@abi-software/plotvuer@npm:2.0.0"
   dependencies:
     "@abi-software/map-utilities": "npm:^1.15.0"
     "@abi-software/svg-sprite": "npm:1.4.0"
@@ -245,7 +245,7 @@ __metadata:
       optional: true
     "@rollup/rollup-win32-x64-msvc":
       optional: true
-  checksum: 10c0/966b3fefae540be1cfe583dae9a0695811187773f763ebc67eb7fd93d751c8eec183a6cd73c995dd8784c7389a0db7acedda4a79a9fe60ca33ab3ed56121dc7b
+  checksum: 10c0/b46ac0dc3020a607433f4a82b356236ba25532bf11cf6ed59c06331b7af28af7759e866bd7186d9f5f27917ea89b1eb047051e1b1d3d7dd2c9866c4fd4e29a47
   languageName: node
   linkType: hard
 
@@ -15202,8 +15202,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "nuxt-app@workspace:."
   dependencies:
-    "@abi-software/mapintegratedvuer": "npm:1.26.0-beta.1"
-    "@abi-software/plotvuer": "npm:^2.0.0-beta.2"
+    "@abi-software/mapintegratedvuer": "npm:1.26.0-beta.2"
+    "@abi-software/plotvuer": "npm:2.0.0"
     "@abi-software/simulationvuer": "npm:4.9.0"
     "@algolia/cache-common": "npm:4.27.0"
     "@deck.gl/core": "npm:9.1.15"
