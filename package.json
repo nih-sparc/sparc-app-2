@@ -31,9 +31,9 @@
     "semver": "^7.8.5"
   },
   "dependencies": {
-    "@abi-software/mapintegratedvuer": "1.26.0",
-    "@abi-software/plotvuer": "2.0.0",
-    "@abi-software/simulationvuer": "4.9.0",
+    "@abi-software/mapintegratedvuer": "1.26.1",
+    "@abi-software/plotvuer": "2.0.1",
+    "@abi-software/simulationvuer": "4.10.0",
     "@algolia/cache-common": "4.27.0",
     "@deck.gl/core": "9.1.15",
     "@deck.gl/extensions": "9.1.15",
