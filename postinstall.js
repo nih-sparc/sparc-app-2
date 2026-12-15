@@ -16,6 +16,5 @@ if (!existsSync('node_modules/patch-package')) {
 }
 
 execSync('patch-package', { stdio: 'inherit' });
-execSync('node ./fix-plotdatahelpers.js', { stdio: 'inherit' });
 execSync('nuxt prepare', { stdio: 'inherit' });
 execSync('node ./verify-resolutions.js', { stdio: 'inherit' });

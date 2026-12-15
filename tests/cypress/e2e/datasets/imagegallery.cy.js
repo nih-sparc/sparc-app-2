@@ -132,7 +132,7 @@ datasetIds.forEach((datasetId) => {
                         })
                       }
                       if (item === 'Plot') {
-                        cy.get('.plot-container > .user-select-none.svg-container').then(($plot) => {
+                        cy.get('.uplot').then(($plot) => {
                           expect($plot, 'Plot should be displayed').to.exist
                         })
                       }
