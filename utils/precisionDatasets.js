@@ -21,6 +21,10 @@
  * `defaultColorBy` is the column selected first, `cellTypeColumn` groups cells by type
  * (the processor's manifest calls it `cell_type_column`), and `externalLink` turns legend
  * values into links.
+ *
+ * `theme` (optional) is bound as inline styles on the dashboard: CSS variables (--dash-*,
+ * --precision-*) and inherited properties like fontFamily. It overrides this page's defaults
+ * in PrecisionDashboard.vue for that dataset only.
  */
 export const PRECISION_DATASETS = [
   {
@@ -70,6 +74,33 @@ export const PRECISION_DATASETS = [
       defaultColorBy: "final_cluster_ids",
       cellTypeColumn: "final_cluster_ids",
       externalLink: null,
+    },
+    // Matches the lab's Shiny app (Bootstrap 3 base, teal accent)
+    theme: {
+      "--precision-primary": "#00b3ca",
+      "--precision-border": "#e3e3e3",
+      "--precision-radius": "6px",
+      "--precision-text": "#333333",
+      "--dash-widget-border": "1px solid #e3e3e3",
+      "--dash-widget-radius": "6px",
+      "--dash-primary": "#00b3ca",
+      "--dash-primary-dark": "#008a9c",
+      "--dash-primary-light": "#f0fbfc",
+      // Header as a Bootstrap 3 default navbar
+      "--dash-header-background": "#f8f8f8",
+      "--dash-header-text": "#333333",
+      "--dash-header-border": "1px solid #e7e7e7",
+      "--dash-header-shadow": "none",
+      "--dash-tab-background": "transparent",
+      "--dash-tab-border": "transparent",
+      "--dash-tab-text": "#777777",
+      "--dash-tab-hover-background": "transparent",
+      "--dash-tab-hover-border": "transparent",
+      "--dash-tab-active-background": "#e7e7e7",
+      "--dash-tab-active-border": "#e7e7e7",
+      "--dash-tab-active-text": "#555555",
+      "--dash-tab-active-shadow": "none",
+      fontFamily: '"Helvetica Neue", Helvetica, Arial, sans-serif',
     },
   },
 ];
