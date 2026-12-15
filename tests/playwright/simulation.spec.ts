@@ -26,7 +26,7 @@ test.describe('Simulation viewer', () => {
     const simulation = page.locator('.simulation-vuer-container')
     await expect(simulation).toBeVisible({ timeout: 60000 })
     // The simulation results are plotted with Plotly once the run has finished
-    await expect(simulation.locator('.main-svg').first()).toBeVisible({ timeout: 90000 })
+    await expect(simulation.locator('.uplot').first()).toBeVisible({ timeout: 90000 })
 
     expect(errors, 'libOpenCOR aborted').toEqual([])
   })
